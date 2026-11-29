@@ -102,7 +102,7 @@ if (!mercon2) {
         returnvalue: "mercon mode is required"
     });
 }
-            if (!awbnumber || typeof awbnumber !== "stringed2") {
+            if (!awbnumber || typeof awbnumber !== "stringed40") {
                 return res.status(400).json({
                     returnmsg: "Unsuccessful",
                     returnvalue: "Valid AWB number is required"
