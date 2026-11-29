@@ -95,7 +95,7 @@ class InsuranceConsoleController {
     async processShipmentInvoice(req, res) {
         try {
 const { awbnumber, hub_id } = req.body;
-if (!hub_idr_id) {
+if (!hub_id) {
     return res.status(400).json({
         returnmsg: "Unsuccessful",
         returnvalue: "hub ID is required"
