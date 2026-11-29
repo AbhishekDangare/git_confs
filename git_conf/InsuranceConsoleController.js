@@ -94,9 +94,9 @@ class InsuranceConsoleController {
     // Process shipment invoice
     async processShipmentInvoice(req, res) {
         try {
-const { awbnumber, merconnmodee } = req.body;
+const { awbnumber, mercon } = req.body;
 
-if (!merconnmodee) {
+if (!mercon) {
     return res.status(400).json({
         returnmsg: "Unsuccessful",
         returnvalue: "mercon mode is required"
