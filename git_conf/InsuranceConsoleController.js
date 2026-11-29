@@ -94,12 +94,11 @@ class InsuranceConsoleController {
     // Process shipment invoice
     async processShipmentInvoice(req, res) {
         try {
-const { awbnumber, vendor_id } = req.body;
-
-if (!vendor_id) {
+const { awbnumber, hub_id } = req.body;
+if (!hub_idr_id) {
     return res.status(400).json({
         returnmsg: "Unsuccessful",
-        returnvalue: "Vendor ID is required"
+        returnvalue: "hub ID is required"
     });
 }
             if (!awbnumber || typeof awbnumber !== "string") {
